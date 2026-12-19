@@ -18,7 +18,7 @@ pipeline {
         stage('2. Application Build & Test') {
             steps {
                 echo "Checking Python syntax..."
-              bat 'python -m py_compile app.py'
+                bat '"C:\\Users\\MANUSHREE S\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" -m py_compile app.py'
             }
         }
 
